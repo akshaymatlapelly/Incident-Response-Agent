@@ -1,0 +1,5 @@
+{
+  "title": "Production API High Latency and 504 Timeouts",
+  "description": "Checkout and order endpoints are timing out with HTTP 504 during peak traffic.",
+  "logs": "2026-12-16T10:01:02Z ERROR db.pool: TimeoutError: QueuePool limit of size 20 overflow 10 reached, connection timed out, timeout 30.00\n2026-12-16T10:01:03Z ERROR api.gateway: Upstream request to /api/v1/orders failed with 504 Gateway Timeout\n2026-12-16T10:01:05Z WARN db.health: Active connections=30, waiting_requests=48"
+}

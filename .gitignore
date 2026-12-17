@@ -1,0 +1,20 @@
+# Environment variables
+.env
+frontend/.env
+*.env.local
+
+# Local SQLite database
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node / Frontend build
+node_modules/
+frontend/node_modules/
+frontend/dist/

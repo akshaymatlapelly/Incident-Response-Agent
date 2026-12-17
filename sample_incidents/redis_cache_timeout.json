@@ -1,0 +1,5 @@
+{
+  "title": "Redis Session Store Connection Refused",
+  "description": "Users are unable to log in after deployment; auth service logs show Redis connection errors.",
+  "logs": "2026-12-16T11:14:20Z ERROR auth.session: redis.exceptions.ConnectionError: Error 111 connecting to redis-prod.internal:6379. Connection refused.\n2026-12-16T11:14:21Z ERROR api.auth: POST /login failed with HTTP 500 - session store unavailable\n2026-12-16T11:14:22Z INFO auth.retry: Retrying Redis connection (attempt 3/3)"
+}
