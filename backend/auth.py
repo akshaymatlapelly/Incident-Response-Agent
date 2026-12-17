@@ -104,6 +104,7 @@ def verify_google_id_token(id_token: str, expected_client_id: str) -> dict[str, 
             signing_key.key,
             algorithms=["RS256"],
             audience=expected_client_id,
+            leeway=60,
             options={"require": ["exp", "sub", "email"]},
         )
         if payload.get("iss") not in GOOGLE_ISSUERS:
